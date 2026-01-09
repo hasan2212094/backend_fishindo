@@ -3,6 +3,7 @@
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\AuthController;
+use App\Http\Controllers\IkanController;
 use App\Http\Controllers\UserController;
 use App\Http\Controllers\FishindoController;
 use App\Http\Controllers\JenisikanController;
@@ -43,11 +44,12 @@ Route::middleware('auth:sanctum')->group(function () {
     Route::get('/jenisikan/{id}', [JenisikanController::class, 'show']);
     Route::put('/jenisikan/{id}', [JenisikanController::class, 'update']);
     Route::delete('/jenisikan/{id}',[JenisikanController::class, 'destroy']);
+    Route::get('/ikan', [JenisikanController::class, 'ikan_list']);
 
-    Route::get('/ikan', [JenisikanController::class, 'index']);
-    Route::post('/ikan', [JenisikanController::class, 'store']);
-    Route::get('/ikan/{id}', [JenisikanController::class, 'show']);
-    Route::put('/ikan/{id}', [JenisikanController::class, 'update']);
-    Route::delete('/ikan/{id}',[JenisikanController::class, 'destroy']);
+    Route::get('/ikan', [IkanController::class, 'index']);
+    Route::post('/ikan', [IkanController::class, 'store']);
+    Route::get('/ikan/{id}', [IkanController::class, 'show']);
+    Route::put('/ikan/{id}', [IkanController::class, 'update']);
+    Route::delete('/ikan/{id}',[IkanController::class, 'destroy']);
 
 });

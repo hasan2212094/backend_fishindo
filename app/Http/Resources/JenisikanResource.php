@@ -17,6 +17,10 @@ class JenisikanResource extends JsonResource
         return [
             'id' => (int) $this->id,
             'name' => $this->name,
+            'ikan' => [
+            'id' => $this->ikan?->id,
+            'name' => $this->ikan?->name,
+        ],
         ];
     }
 }

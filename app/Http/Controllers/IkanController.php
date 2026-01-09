@@ -5,7 +5,7 @@ namespace App\Http\Controllers;
 use App\Models\Ikan;
 use Illuminate\Http\Request;
 
-class JenisikanController extends Controller
+class IkanController extends Controller
 {
     public function index()
     {

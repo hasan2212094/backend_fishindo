@@ -12,10 +12,14 @@ class Jenisikan extends Model
 
     protected $table = 'jenisikans';
 
-    protected $fillable = ['name'];
+    protected $fillable = ['ikan_id','name'];
 
     public function fishindo()
     {
         return $this->hasMany(Fishindo::class, 'jenisikan_id');
+    }
+      public function ikan()
+    {
+        return $this->belongsTo(Ikan::class, 'ikan_id');
     }
 }

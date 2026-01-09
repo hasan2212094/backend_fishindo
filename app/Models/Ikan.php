@@ -10,8 +10,8 @@ class Ikan extends Model
 
     protected $fillable = ['name'];
 
-    public function fishindo()
+     public function jenisikans()
     {
-        return $this->hasMany(Fishindo::class, 'jenisikan_id');
+        return $this->hasMany(Jenisikan::class, 'ikan_id');
     }
 }
